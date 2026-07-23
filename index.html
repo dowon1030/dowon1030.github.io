@@ -1,0 +1,215 @@
+<title>조유찬 · 자기소개</title>
+<style>
+  :root {
+    --field: #0d3b2e;
+    --field-deep: #0a2f24;
+    --line: #f5f7f2;
+    --amber: #f4b740;
+    --amber-deep: #d99a1f;
+    --ink: #14201b;
+    --paper: #f3f5ef;
+    --card: #ffffff;
+    --muted: #5c6b62;
+    --border: #dbe2d8;
+    --hero-text: #f5f7f2;
+    --hero-sub: #b7cabf;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #0c1512;
+      --card: #131f1a;
+      --ink: #e8efe9;
+      --muted: #90a398;
+      --border: #24352d;
+    }
+  }
+  :root[data-theme="light"] {
+    --paper: #f3f5ef; --card: #ffffff; --ink: #14201b; --muted: #5c6b62; --border: #dbe2d8;
+  }
+  :root[data-theme="dark"] {
+    --paper: #0c1512; --card: #131f1a; --ink: #e8efe9; --muted: #90a398; --border: #24352d;
+  }
+
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Pretendard", -apple-system, BlinkMacSystemFont, "Segoe UI", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- HERO ---------- */
+  .hero {
+    position: relative;
+    background: transparent;
+    color: var(--ink);
+    overflow: hidden;
+    border-bottom: 3px solid var(--amber);
+  }
+  .pitch-lines, .center-circle { display: none; }
+  .hero-inner {
+    position: relative;
+    padding: 92px 24px 84px;
+    max-width: 860px; margin: 0 auto;
+    text-align: center;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 0.72rem; letter-spacing: 0.28em; text-transform: uppercase;
+    color: var(--amber-deep);
+    font-weight: 700;
+    margin-bottom: 20px;
+  }
+  .hero h1 {
+    margin: 0;
+    font-size: clamp(3.4rem, 13vw, 6.5rem);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    line-height: 0.95;
+    text-wrap: balance;
+    color: var(--ink);
+  }
+  .hero .roman {
+    display: block;
+    margin-top: 14px;
+    font-size: clamp(0.85rem, 3vw, 1.1rem);
+    letter-spacing: 0.42em;
+    text-transform: uppercase;
+    font-weight: 600;
+    color: var(--muted);
+    padding-left: 0.42em;
+  }
+  .kit-number {
+    position: absolute; top: 34px; right: 34px;
+    font-size: clamp(2.4rem, 9vw, 4.2rem);
+    font-weight: 900;
+    color: rgba(244,183,64,0.9);
+    line-height: 1;
+  }
+  .kit-number small {
+    display: block; font-size: 0.24em; letter-spacing: 0.3em;
+    color: var(--muted); font-weight: 700; text-align: center;
+    margin-top: 6px;
+  }
+
+  /* ---------- CONTENT ---------- */
+  main { padding: 64px 0 40px; }
+  .lead {
+    font-size: 1.28rem;
+    line-height: 1.6;
+    text-wrap: balance;
+    max-width: 42ch;
+    margin: 0 auto 56px;
+    text-align: center;
+    color: var(--ink);
+  }
+  .lead b { color: var(--amber-deep); font-weight: 800; }
+
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 16px;
+    margin-bottom: 56px;
+  }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 26px 24px;
+  }
+  .card .tag {
+    display: flex; align-items: center; gap: 8px;
+    font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase;
+    font-weight: 700; color: var(--muted);
+    margin-bottom: 12px;
+  }
+  .card .tag .dot {
+    width: 8px; height: 8px; border-radius: 50%; background: var(--amber);
+  }
+  .card .value { font-size: 1.42rem; font-weight: 800; letter-spacing: -0.01em; }
+  .card .value span { font-size: 0.98rem; font-weight: 500; color: var(--muted); }
+
+  /* 관심사 배너 */
+  .passion {
+    background: var(--field);
+    color: var(--hero-text);
+    border-radius: 16px;
+    padding: 40px 34px;
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+  .passion::after {
+    content: "⚽";
+    position: absolute; right: -10px; bottom: -18px;
+    font-size: 8rem; opacity: 0.08;
+  }
+  .passion h2 {
+    margin: 0 0 10px;
+    font-size: 1.9rem; font-weight: 900; letter-spacing: -0.01em;
+  }
+  .passion p { margin: 0 auto; max-width: 40ch; color: var(--hero-sub); }
+  .passion .amber { color: var(--amber); }
+
+  footer {
+    text-align: center;
+    padding: 40px 24px 56px;
+    color: var(--muted);
+    font-size: 0.85rem;
+    letter-spacing: 0.04em;
+  }
+
+  @media (max-width: 520px) {
+    .center-circle { display: none; }
+    .kit-number { top: 20px; right: 20px; }
+  }
+</style>
+
+<header class="hero">
+  <div class="pitch-lines"></div>
+  <div class="center-circle"></div>
+  <div class="kit-number">10<small>MF</small></div>
+  <div class="hero-inner">
+    <span class="eyebrow">자기소개 · Self Introduction</span>
+    <h1>조유찬<span class="roman">Cho Yu-chan</span></h1>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <p class="lead">
+      안녕하세요! 저는 <b>동일미래과학고등학교</b>에 다니는 학생 조유찬입니다.
+      운동장에서 뛰는 걸 가장 좋아하고, 새로운 걸 배우는 데에 열정이 있어요.
+    </p>
+
+    <section class="cards">
+      <div class="card">
+        <div class="tag"><span class="dot"></span>이름</div>
+        <div class="value">조유찬</div>
+      </div>
+      <div class="card">
+        <div class="tag"><span class="dot"></span>학교</div>
+        <div class="value">동일미래과학고 <span>재학 중</span></div>
+      </div>
+      <div class="card">
+        <div class="tag"><span class="dot"></span>취미</div>
+        <div class="value">축구 <span>⚽</span></div>
+      </div>
+    </section>
+
+    <section class="passion">
+      <h2>그라운드 위에서, <span class="amber">조유찬</span></h2>
+      <p>
+        축구는 저에게 단순한 취미가 아니라 친구들과 호흡을 맞추고
+        끝까지 포기하지 않는 법을 배우는 시간이에요. 오늘도 킥오프 준비 완료!
+      </p>
+    </section>
+  </div>
+</main>
+
+<footer>
+  © 2026 조유찬 · Made with ⚽
+</footer>
